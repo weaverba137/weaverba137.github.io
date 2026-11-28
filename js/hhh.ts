@@ -84,7 +84,7 @@ $(
             offset: 1400
         }];
         let hhh: jquery.flot.dataSeries[] = [];
-        let previousPoint: number = null;
+        let previousPoint: number = -1;
         let replot = function(): void {
             let plot1_area: JQuery<HTMLElement> = $("#plot1_area");
             let plot2_area: JQuery<HTMLElement> = $("#plot2_area");
@@ -171,14 +171,14 @@ $(
             };
             let handle_plot_hover = function(_event: JQuery.Event, _pos: jquery.flot.point, item: jquery.flot.item): void {
                 if (item) {
-                    if (previousPoint !== item.dataIndex) {
+                    if (previousPoint != item.dataIndex) {
                         $('#tooltip').remove();
                         showTooltip(item);
                         previousPoint = item.dataIndex;
                     }
                 } else {
                     $('#tooltip').remove();
-                    previousPoint = null;
+                    previousPoint = -1;
                 }
             };
             plot1_area.bind("plotselected", function(_event: JQuery.Event, ranges: SelectionRange): void {

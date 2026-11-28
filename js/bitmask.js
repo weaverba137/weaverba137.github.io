@@ -1,3 +1,4 @@
+"use strict";
 function updateBitmask(name) {
     let bitmask = 0;
     let big_two = 2n;

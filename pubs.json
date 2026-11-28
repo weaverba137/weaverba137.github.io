@@ -2992,6 +2992,16 @@
                     "id": "2026AJ....171..292L"
                 },
                 {
+                    "meta": "DESI-2022-0130",
+                    "author": ["Arjun Dey", "et al."],
+                    "title": "The Backup Program of the Dark Energy Spectroscopic Instrument's Milky Way Survey",
+                    "journal": "Astron. J.",
+                    "volume": 171,
+                    "pages": "438",
+                    "year": 2026,
+                    "id": "2026AJ....171..348D"
+                },
+                {
                     "meta": "DESI-2025-0698",
                     "author": ["F. Qin", "et al."],
                     "title": "The DESI DR1 peculiar velocity survey: Growth rate measurements from the galaxy power spectrum",
@@ -3082,6 +3092,26 @@
                     "id": "2026ApJ..1001..162A"
                 },
                 {
+                    "meta": "DESI-2024-0499",
+                    "author": ["G. E. Medina", "et al."],
+                    "title": "The DESI Y1 RR Lyrae Catalog. I. Empirical Modeling of the Cyclic Variation of Spectroscopic Properties and a Chemodynamical Analysis of the Outer Halo",
+                    "journal": "Astrophys. J.",
+                    "volume": 1010,
+                    "pages": "2",
+                    "year": 2026,
+                    "id": "2026ApJ..1010....2M"
+                },
+                {
+                    "meta": "DESI-2025-0522",
+                    "author": ["G. E. Medina", "et al."],
+                    "title": "The DESI Y1 RR Lyrae Catalog. II. The Metallicity Dependency of Pulsational Properties, the Shape of the RR Lyrae Instability Strip, and Metal Rich RR Lyrae",
+                    "journal": "Astrophys. J.",
+                    "volume": 1010,
+                    "pages": "3",
+                    "year": 2026,
+                    "id": "2026ApJ..1010....3M"
+                },
+                {
                     "meta": "DESI-2025-0708",
                     "author": ["Xander J. Hall", "et al."],
                     "title": "AT2025ulz and S250818k: Leveraging DESI Spectroscopy in the Hunt for a Kilonova Associated with a Subsolar-mass Gravitational-wave Candidate",
@@ -3152,6 +3182,66 @@
                     "id": "2026JCAP...04..048K"
                 },
                 {
+                    "meta": "DESI-2024-0311",
+                    "author": ["D. Valcin", "et al."],
+                    "title": "Combined tracer analysis for DESI 2024 BAO",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 4,
+                    "pages": "058",
+                    "year": 2026,
+                    "id": "2026JCAP...04..058V"
+                },
+                {
+                    "meta": "DESI-2025-0595",
+                    "author": ["R. Cereskaite", "et al."],
+                    "title": "Inference of the linear matter power spectrum at <var>z</var> = 0 using DESI DR1 Full-Shape data",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 4,
+                    "pages": "080",
+                    "year": 2026,
+                    "id": "2026JCAP...04..080C"
+                },
+                {
+                    "meta": "DESI-2024-0363",
+                    "author": ["X. Chen", "et al."],
+                    "title": "Extensive analysis of reconstruction algorithms for DESI 2024 baryon acoustic oscillations",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 5,
+                    "pages": "001",
+                    "year": 2026,
+                    "id": "2026JCAP...05..001C"
+                },
+                {
+                    "meta": "DESI-2025-0538",
+                    "author": ["E. Fernández-García", "et al."],
+                    "title": "DESI DR2 reference mocks: clustering results from UCHUU-BGS and LRG",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 5,
+                    "pages": "002",
+                    "year": 2026,
+                    "id": "2026JCAP...05..002F"
+                },
+                {
+                    "meta": "DESI-2025-0616",
+                    "author": ["J. Morawetz", "et al."],
+                    "title": "Frequentist cosmological constraints from full-shape clustering measurements in DESI DR1",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 8,
+                    "pages": "001",
+                    "year": 2026,
+                    "id": "2026JCAP...08..001M"
+                },
+                {
+                    "meta": "DESI-2024-0498",
+                    "author": ["ChangHoon Hahn", "et al."],
+                    "title": "Reconstructing Quasar Spectra and Measuring the Lyα Forest with SPENDERQ",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 9,
+                    "pages": "042",
+                    "year": 2026,
+                    "id": "2026JCAP...09..042H"
+                },
+                {
                     "meta": "DESI-2025-0590",
                     "author": ["Sergey E. Koposov", "et al."],
                     "title": "DESI Data Release 1: Stellar Catalogue",
@@ -3202,6 +3292,16 @@
                     "id": "2026MNRAS.547ag010N"
                 },
                 {
+                    "meta": "DESI-2025-0558",
+                    "author": ["J. Siegel", "et al."],
+                    "title": "Intrinsic alignment demographics for next-generation lensing: revealing galaxy property trends with DESI Y1 direct measurements",
+                    "journal": "Mon. Not. Roy. Ast. Soc.",
+                    "volume": 522,
+                    "pages": "stag1691",
+                    "year": 2026,
+                    "id": "2026MNRAS.552g1691S"
+                },
+                {
                     "meta": "DESI-2024-0520",
                     "author": ["L. Casas", "et al."],
                     "title": "Validation of the DESI DR2 Lyα BAO analysis using synthetic datasets",
@@ -3232,76 +3332,16 @@
                     "id": "2026PhRvD.113f3565H"
                 },
                 {
-                    "meta": "DESI-2024-0363",
-                    "author": ["X. Chen", "et al."],
-                    "title": "Extensive analysis of reconstruction algorithms for DESI 2024 baryon acoustic oscillations",
-                    "id": "2411.19738"
-                },
-                {
-                    "meta": "DESI-2024-0499",
-                    "author": ["Gustavo E. Medina", "et al."],
-                    "title": "The DESI Y1 RR Lyrae catalog I: Empirical modeling of the cyclic variation of spectroscopic properties and a chemodynamical analysis of the outer halo",
-                    "id": "2504.02924"
-                },
-                {
                     "meta": "DESI-2024-0503",
                     "author": ["Christian Aganze", "et al."],
                     "title": "The Cocytos Stream: A Disrupted Globular Cluster from our Last Major Merger?",
                     "id": "2504.11687"
                 },
                 {
-                    "meta": "DESI-2025-0522",
-                    "author": ["Gustavo E. Medina", "et al."],
-                    "title": "The DESI Y1 RR Lyrae catalog II: The metallicity dependency of pulsational properties, the shape of the RR Lyrae instability strip, and metal rich RR Lyrae",
-                    "id": "2505.10614"
-                },
-                {
-                    "meta": "DESI-2022-0130",
-                    "author": ["Arjun Dey", "et al."],
-                    "title": "The Backup Program of the Dark Energy Spectroscopic Instrument's Milky Way Survey",
-                    "id": "2505.17230"
-                },
-                {
-                    "meta": "DESI-2024-0498",
-                    "author": ["ChangHoon Hahn", "et al."],
-                    "title": "Reconstructing Quasar Spectra and Measuring the Lyα Forest with SpenderQ",
-                    "id": "2506.18986"
-                },
-                {
                     "meta": "DESI-2025-0542",
                     "author": ["S. Heydenreich", "et al."],
                     "title": "Lensing Without Borders: Measurements of galaxy-galaxy lensing and projected galaxy clustering in DESI DR1",
                     "id": "2506.21677"
-                },
-                {
-                    "meta": "DESI-2025-0538",
-                    "author": ["R. Fernández-García", "et al."],
-                    "title": "DESI DR2 reference mocks: clustering results from Uchuu-BGS and LRG",
-                    "id": "2507.01593"
-                },
-                {
-                    "meta": "DESI-2025-0558",
-                    "author": ["J. Siegel", "et al."],
-                    "title": "Intrinsic alignment demographics for next-generation lensing: Revealing galaxy property trends with DESI Y1 direct measurements",
-                    "id": "2507.11530"
-                },
-                {
-                    "meta": "DESI-2025-0595",
-                    "author": ["R. Cereskaite", "et al."],
-                    "title": "Inference of matter power spectrum at <var>z</var>=0 using DESI DR1 Full-Shape data",
-                    "id": "2507.16590"
-                },
-                {
-                    "meta": "DESI-2024-0311",
-                    "author": ["D. Valcin", "et al."],
-                    "title": "Combined tracer analysis for DESI 2024 BAO",
-                    "id": "2508.05467"
-                },
-                {
-                    "meta": "DESI-2025-0616",
-                    "author": ["James Morawetz", "et al."],
-                    "title": "Frequentist Cosmological Constraints from Full-Shape Clustering Measurements in DESI DR1",
-                    "id": "2508.11811"
                 },
                 {
                     "meta": "DESI-2025-0619",

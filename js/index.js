@@ -1,3 +1,4 @@
+"use strict";
 $(function () {
     let ip = { ip: "::1",
         hostname: "localhost.localdomain",

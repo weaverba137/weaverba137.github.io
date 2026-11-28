@@ -1,3 +1,4 @@
+"use strict";
 $(function () {
     let P;
     let renderArticle = function (article) {
@@ -20,7 +21,7 @@ $(function () {
             else {
                 if (article.hasOwnProperty("id")) {
                     let b = article;
-                    u = "https://ui.adsabs.harvard.edu/abs/" + b.id + "/abstract";
+                    u = "https://scixplorer.org/abs/" + b.id + "/abstract";
                 }
             }
             let aa = article;

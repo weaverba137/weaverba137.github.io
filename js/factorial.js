@@ -1,3 +1,4 @@
+"use strict";
 function factorial(n) {
     if (n < 0n)
         throw new Error("Factorial of negative number!");

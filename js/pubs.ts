@@ -100,7 +100,7 @@ $(
                 } else {
                     if (article.hasOwnProperty("id")) {
                         let b = article as JournalArticle;
-                        u = "https://ui.adsabs.harvard.edu/abs/" + b.id + "/abstract";
+                        u = "https://scixplorer.org/abs/" + b.id + "/abstract";
                     }
                 }
                 let aa = article as JournalArticle;

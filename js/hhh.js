@@ -1,3 +1,4 @@
+"use strict";
 $(function () {
     const special_dates = [{
             time: (new Date(2003, 10, 20)).getTime(),
@@ -29,7 +30,7 @@ $(function () {
             offset: 1400
         }];
     let hhh = [];
-    let previousPoint = null;
+    let previousPoint = -1;
     let replot = function () {
         let plot1_area = $("#plot1_area");
         let plot2_area = $("#plot2_area");
@@ -116,7 +117,7 @@ $(function () {
         };
         let handle_plot_hover = function (_event, _pos, item) {
             if (item) {
-                if (previousPoint !== item.dataIndex) {
+                if (previousPoint != item.dataIndex) {
                     $('#tooltip').remove();
                     showTooltip(item);
                     previousPoint = item.dataIndex;
@@ -124,7 +125,7 @@ $(function () {
             }
             else {
                 $('#tooltip').remove();
-                previousPoint = null;
+                previousPoint = -1;
             }
         };
         plot1_area.bind("plotselected", function (_event, ranges) {

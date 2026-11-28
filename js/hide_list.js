@@ -1,3 +1,4 @@
+"use strict";
 function toggle(link) {
     let i = $(link).prev();
     let ul = $(link).next();
