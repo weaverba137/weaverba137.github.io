@@ -3002,6 +3002,16 @@
                     "id": "2026AJ....171..348D"
                 },
                 {
+                    "meta": "DESI-2025-0655",
+                    "author": ["Lucas Napolitano", "et al."],
+                    "title": "The Composite Spectrum of QSO Absorption Line Systems in DESI DR2",
+                    "journal": "Astron. J.",
+                    "volume": 172,
+                    "pages": "250",
+                    "year": 2026,
+                    "id": "2026AJ....172..250N"
+                },
+                {
                     "meta": "DESI-2025-0698",
                     "author": ["F. Qin", "et al."],
                     "title": "The DESI DR1 peculiar velocity survey: Growth rate measurements from the galaxy power spectrum",
@@ -3092,6 +3102,16 @@
                     "id": "2026ApJ..1001..162A"
                 },
                 {
+                    "meta": "DESI-2025-0608",
+                    "author": ["E. McArthur", "et al."],
+                    "title": "Quasars Acting as Strong Lenses Found in DESI DR1",
+                    "journal": "Astrophys. J.",
+                    "volume": 1006,
+                    "pages": "147",
+                    "year": 2026,
+                    "id": "2026ApJ..1006..147M"
+                },
+                {
                     "meta": "DESI-2024-0499",
                     "author": ["G. E. Medina", "et al."],
                     "title": "The DESI Y1 RR Lyrae Catalog. I. Empirical Modeling of the Cyclic Variation of Spectroscopic Properties and a Chemodynamical Analysis of the Outer Halo",
@@ -3110,6 +3130,36 @@
                     "pages": "3",
                     "year": 2026,
                     "id": "2026ApJ..1010....3M"
+                },
+                {
+                    "meta": "DESI-2025-0669",
+                    "author": ["Ana&nbsp;Sofía M. Uzsoy", "et al."],
+                    "title": "Effect of Local Environment on Lyα Line Profile in DESI/ODIN LAEs",
+                    "journal": "Astrophys. J.",
+                    "volume": 1010,
+                    "pages": "76",
+                    "year": 2026,
+                    "id": "2026ApJ..1010...76U"
+                },
+                {
+                    "meta": "DESI-2025-0666",
+                    "author": ["Helena Treiber", "et al."],
+                    "title": "Dwarf Galaxy Halo Masses from Spectroscopic and Photometric Lensing in DESI and DES",
+                    "journal": "Astrophys. J.",
+                    "volume": 1012,
+                    "pages": "49",
+                    "year": 2026,
+                    "id": "2026ApJ..1012...49T"
+                },
+                {
+                    "meta": "DESI-2025-0674",
+                    "author": ["Ting-Wen Lan", "et al."],
+                    "title": "The Multi-Phase Circumgalactic Medium of DESI Emission-Line Galaxies at <var>z</var>~1.5",
+                    "journal": "Astrophys. J.",
+                    "volume": 1012,
+                    "pages": "55",
+                    "year": 2026,
+                    "id": "2026ApJ..1012...55L"
                 },
                 {
                     "meta": "DESI-2025-0708",
@@ -3222,6 +3272,36 @@
                     "id": "2026JCAP...05..002F"
                 },
                 {
+                    "meta": "DESI-2025-0650",
+                    "author": ["Wynne Turner", "et al."],
+                    "title": "Probing the limits of cosmological information from the Lyman-α forest 2-point correlation functions",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 5,
+                    "pages": "010",
+                    "year": 2026,
+                    "id": "2026JCAP...05..010T"
+                },
+                {
+                    "meta": "DESI-2025-0686",
+                    "author": ["J. Choppin&nbsp;de&nbsp;Janvry", "et al."],
+                    "title": "Full calibration of the tomographic redshift distribution from the HSC PDR3 Shape Catalog with DESI",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 5,
+                    "pages": "073",
+                    "year": 2026,
+                    "id": "2026JCAP...05..073C"
+                },
+                {
+                    "meta": "DESI-2024-0349",
+                    "author": ["R. Gsponer", "et al."],
+                    "title": "Fiducial-cosmology-dependent systematics for the DESI 2024 full-shape analysis",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
+                    "volume": 6,
+                    "pages": "010",
+                    "year": 2026,
+                    "id": "2026JCAP...06..010G"
+                },
+                {
                     "meta": "DESI-2025-0616",
                     "author": ["J. Morawetz", "et al."],
                     "title": "Frequentist cosmological constraints from full-shape clustering measurements in DESI DR1",
@@ -3242,24 +3322,24 @@
                     "id": "2026JCAP...09..042H"
                 },
                 {
-                    "meta": "DESI-2025-0590",
-                    "author": ["Sergey E. Koposov", "et al."],
-                    "title": "DESI Data Release 1: Stellar Catalogue",
-                    "journal": "Open J. Astrophys.",
+                    "meta": "DESI-2024-0464",
+                    "author": ["R. Calderon", "et al."],
+                    "title": "Constraining GREA, an alternative theory accounting for the present cosmic acceleration",
+                    "journal": "J. Cosmo. Astro-Part. Phys.",
                     "volume": 9,
-                    "pages": "55260",
+                    "pages": "080",
                     "year": 2026,
-                    "id": "2026OJAp....955260K"
+                    "id": "2026JCAP...09..080C"
                 },
                 {
-                    "meta": "DESI-2025-0639",
-                    "author": ["Ni&nbsp;Putu&nbsp;Audita&nbsp;Placida Emas", "et al."],
-                    "title": "Validation of the DESI-DR1 3x2-pt analysis: scale cut and shear ratio tests",
-                    "journal": "Open J. Astrophys.",
-                    "volume": 9,
-                    "pages": "59886",
+                    "meta": "DESI-2025-0558",
+                    "author": ["J. Siegel", "et al."],
+                    "title": "Intrinsic alignment demographics for next-generation lensing: revealing galaxy property trends with DESI Y1 direct measurements",
+                    "journal": "Mon. Not. Roy. Ast. Soc.",
+                    "volume": 522,
+                    "pages": "stag1691",
                     "year": 2026,
-                    "id": "2026OJAp....959886E"
+                    "id": "2026MNRAS.552g1691S"
                 },
                 {
                     "meta": "DESI-2024-0517",
@@ -3292,14 +3372,44 @@
                     "id": "2026MNRAS.547ag010N"
                 },
                 {
-                    "meta": "DESI-2025-0558",
-                    "author": ["J. Siegel", "et al."],
-                    "title": "Intrinsic alignment demographics for next-generation lensing: revealing galaxy property trends with DESI Y1 direct measurements",
+                    "meta": "DESI-2025-0585",
+                    "author": ["Samuel G. Moore", "et al."],
+                    "title": "DESI DR2 Galaxy luminosity functions",
                     "journal": "Mon. Not. Roy. Ast. Soc.",
-                    "volume": 522,
-                    "pages": "stag1691",
+                    "volume": 549,
+                    "pages": "stag866",
                     "year": 2026,
-                    "id": "2026MNRAS.552g1691S"
+                    "id": "2026MNRAS.549ag866M"
+                },
+                {
+                    "meta": "DESI-2025-0590",
+                    "author": ["Sergey E. Koposov", "et al."],
+                    "title": "DESI Data Release 1: Stellar Catalogue",
+                    "journal": "Open J. Astrophys.",
+                    "volume": 9,
+                    "pages": "55260",
+                    "year": 2026,
+                    "id": "2026OJAp....955260K"
+                },
+                {
+                    "meta": "DESI-2025-0639",
+                    "author": ["Ni&nbsp;Putu&nbsp;Audita&nbsp;Placida Emas", "et al."],
+                    "title": "Validation of the DESI-DR1 3x2-pt analysis: scale cut and shear ratio tests",
+                    "journal": "Open J. Astrophys.",
+                    "volume": 9,
+                    "pages": "59886",
+                    "year": 2026,
+                    "id": "2026OJAp....959886E"
+                },
+                {
+                    "meta": "DESI-2025-0649",
+                    "author": ["Andrew Nguyen", "et al."],
+                    "title": "Detection of supernova magnitude fluctuations induced by large-scale structure",
+                    "journal": "Open J. Astrophys.",
+                    "volume": 9,
+                    "pages": "61766",
+                    "year": 2026,
+                    "id": "2026OJAp....961766N"
                 },
                 {
                     "meta": "DESI-2024-0520",
@@ -3332,6 +3442,26 @@
                     "id": "2026PhRvD.113f3565H"
                 },
                 {
+                    "meta": "DESI-2025-0705",
+                    "author": ["Andrea Crespi", "et al."],
+                    "title": "Baryon fraction from the BAO amplitude: A consistent approach to parametrizing perturbation growth",
+                    "journal": "Phys. Rev. D",
+                    "volume": 114,
+                    "pages": "043545",
+                    "year": 2026,
+                    "id": "2026PhRvD.114d3545C"
+                },
+                {
+                    "meta": "DESI-2025-0710",
+                    "author": ["Caitlin Ross", "et al."],
+                    "title": "The DESI DR1 Peculiar Velocity Survey: Fundamental Plane Catalogue",
+                    "journal": "Pub. Ast. Soc. Aust.",
+                    "volume": 43,
+                    "pages": "e114",
+                    "year": 2026,
+                    "id": "2026PASA...43..114R"
+                },
+                {
                     "meta": "DESI-2024-0503",
                     "author": ["Christian Aganze", "et al."],
                     "title": "The Cocytos Stream: A Disrupted Globular Cluster from our Last Major Merger?",
@@ -3350,18 +3480,6 @@
                     "id": "2508.19351"
                 },
                 {
-                    "meta": "DESI-2024-0349",
-                    "author": ["R. Gsponer", "et al."],
-                    "title": "Fiducial-Cosmology-dependent systematics for the DESI 2024 Full-Shape Analysis",
-                    "id": "2509.08057"
-                },
-                {
-                    "meta": "DESI-2025-0650",
-                    "author": ["Wynne Turner", "et al."],
-                    "title": "Probing the limits of cosmological information from the Lyman-α forest 2-point correlation functions",
-                    "id": "2509.14322"
-                },
-                {
                     "meta": "DESI-2025-0612",
                     "author": ["Andrei Cuceu", "et al."],
                     "title": "DESI DR1 Lyα forest: 3D full-shape analysis and cosmological constraints",
@@ -3374,82 +3492,16 @@
                     "id": "2509.18089"
                 },
                 {
-                    "meta": "DESI-2025-0666",
-                    "author": ["Helena Treiber", "et al."],
-                    "title": "Dwarf galaxy halo masses from spectroscopic and photometric lensing in DESI and DES",
-                    "id": "2509.20434"
-                },
-                {
-                    "meta": "DESI-2024-0464",
-                    "author": ["R. Calderon", "et al."],
-                    "title": "Constraining GREA, an alternative theory accounting for the present cosmic acceleration",
-                    "id": "2509.21491"
-                },
-                {
-                    "meta": "DESI-2025-0649",
-                    "author": ["A. Nguyen", "et al."],
-                    "title": "Detection of supernova magnitude fluctuations induced by large-scale structure",
-                    "id": "2510.07673"
-                },
-                {
                     "meta": "DESI-2025-0647",
                     "author": ["Zhiwei Shao", "et al."],
                     "title": "Direct Measurement of Galaxy Assembly Bias using DESI DR1 Data",
                     "id": "2510.20896"
                 },
                 {
-                    "meta": "DESI-2025-0585",
-                    "author": ["Samuel G. Moore", "et al."],
-                    "title": "DESI DR2 Galaxy Luminosity Functions",
-                    "id": "2511.01803"
-                },
-                {
-                    "meta": "DESI-2025-0608",
-                    "author": ["Everett McArthur", "et al."],
-                    "title": "Quasars acting as Strong Lenses Found in DESI DR1",
-                    "id": "2511.02009"
-                },
-                {
-                    "meta": "DESI-2025-0674",
-                    "author": ["Ting-Wen Lan", "et al."],
-                    "title": "The Multi-Phase Circumgalactic Medium of DESI Emission-Line Galaxies at <var>z</var>~1.5",
-                    "id": "2511.03195"
-                },
-                {
-                    "meta": "DESI-2025-0669",
-                    "author": ["Ana Sofía M. Uzsoy", "et al."],
-                    "title": "Effect of local environment on Lyα line profile in DESI/ODIN LAEs",
-                    "id": "2511.17498"
-                },
-                {
-                    "meta": "DESI-2025-0686",
-                    "author": ["J. Choppin de Janvry", "et al."],
-                    "title": "Full calibration of the tomographic redshift distribution from the HSC PDR3 Shape Catalog with DESI",
-                    "id": "2511.18133"
-                },
-                {
                     "meta": "DESI-2025-0709",
                     "author": ["Alex Krolewski", "et al."],
                     "title": "A measurement of <var>H</var><sub>0</sub> from DESI DR1 using energy densities",
                     "id": "2511.23432"
-                },
-                {
-                    "meta": "DESI-2025-0705",
-                    "author": ["Andrea Crespi", "et al."],
-                    "title": "Baryon fraction from the BAO amplitude: a consistent approach to parameterizing perturbation growth",
-                    "id": "2511.23459"
-                },
-                {
-                    "meta": "DESI-2025-0655",
-                    "author": ["Lucas Napolitano", "et al."],
-                    "title": "The Composite Spectrum of QSO Absorption Line Systems in DESI DR2",
-                    "id": "2512.02992"
-                },
-                {
-                    "meta": "DESI-2025-0710",
-                    "author": ["C. E. Ross", "et al."],
-                    "title": "The DESI DR1 Peculiar Velocity Survey: Fundamental Plane Catalogue",
-                    "id": "2512.03226"
                 },
                 {
                     "meta": "DESI-2025-0692",
