@@ -3902,6 +3902,16 @@
                     "id": "2026PhRvD.114h3541H"
                 },
                 {
+                    "meta": "DESI-2026-0838",
+                    "author": ["N. Sanders", "et al."],
+                    "title": "Unified tracer analysis of DESI DR2 baryon acoustic oscillations",
+                    "journal": "Phys. Rev. D",
+                    "volume": 114,
+                    "pages": "123528",
+                    "year": 2026,
+                    "id": "2026PhRvD.114k3528S"
+                },
+                {
                     "meta": "DESI-2025-0710",
                     "author": ["Caitlin Ross", "et al."],
                     "title": "The DESI DR1 Peculiar Velocity Survey: Fundamental Plane Catalogue",
@@ -4060,12 +4070,6 @@
                     "author": ["J. Chaves-Montero", "et al."],
                     "title": "Lyman-α forest holography: 3D predictions from 1D measurements",
                     "id": "2607.27413"
-                },
-                {
-                    "meta": "DESI-2026-0838",
-                    "author": ["N. Sanders", "et al."],
-                    "title": "A Unified Tracer Analysis of DESI DR2 Baryon Acoustic Oscillations",
-                    "id": "2608.27830"
                 },
                 {
                     "meta": "DESI-2025-0755",
